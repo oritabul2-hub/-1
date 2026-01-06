@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>פוטוסינתזה – אינפוגרפיקה אינטראקטיבית</title>
+<style>
+body{font-family:Arial;background:#f4f7f6;margin:0;padding:0}
+header{background:#2e8b57;color:white;padding:20px;text-align:center}
+section{background:white;margin:20px;padding:20px;border-radius:12px;box-shadow:0 2px 6px rgba(0,0,0,0.1)}
+h2{color:#2e8b57}
+.button{background:#2e8b57;color:white;padding:10px 15px;border-radius:8px;cursor:pointer;display:inline-block;margin-top:10px}
+.hidden{display:none}
+footer{text-align:center;padding:15px;color:#555}
+</style>
+<script>
+function toggle(id){
+ const el=document.getElementById(id);
+ el.style.display = el.style.display==='none'?'block':'none';
+}
+</script>
+</head>
+<body>
+<header>
+<h1>פוטוסינתזה</h1>
+
+</header>
+
+<section>
+<h2>מהי פוטוסינתזה?</h2>
+<p>פוטוסינתזה היא תהליך שבו צמחים משתמשים באור השמש כדי לייצר לעצמם מזון.</p>
+<div class="button" onclick="toggle('who')">מי מבצע פוטוסינתזה?</div>
+<div id="who" class="hidden">
+<p>צמחים, אצות וחלק מהחיידקים.<br>בני אדם ובעלי חיים לא מבצעים פוטוסינתזה.</p>
+</div>
+</section>
+
+<section>
+<h2>איפה מתרחשת פוטוסינתזה?</h2>
+<p>התהליך מתרחש בעלים של הצמח.</p>
+<div class="button" onclick="toggle('where')">באיזה חלק של התא?</div>
+<div id="where" class="hidden">
+<p>בכלורופלסט – זהו חלק בתא שמכיל חומר ירוק שנקרא כלורופיל.</p>
+</div>
+</section>
+
+<section>
+<h2>איך התהליך קורה?</h2>
+<p>☀️ אור שמש + 💧 מים + 🌬️ פחמן דו־חמצני</p>
+<p>⬇️</p>
+<p>🍬 נוצר סוכר (גלוקוז) + 🌬️ נפלט חמצן</p>
+<p><strong>התגובה הכימית:</strong></p>
+<p>6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂</p>
+</section>
+
+<section>
+<h2>גורמים שמשפיעים על קצב הפוטוסינתזה</h2>
+<p>בגרף רואים את הקשר בין עוצמת האור לבין קצב הפוטוסינתזה.</p>
+
+<svg width="100%" height="250" viewBox="0 0 500 250" style="background:#f9f9f9;border:1px solid #ccc">
+  <line x1="50" y1="200" x2="450" y2="200" stroke="black" />
+  <line x1="50" y1="200" x2="50" y2="30" stroke="black" />
+  <text x="200" y="230">עוצמת האור</text>
+  <text x="5" y="120" transform="rotate(-90 5,120)">קצב פוטוסינתזה</text>
+  <path d="M50 200 Q200 80 300 80 T450 80" fill="none" stroke="green" stroke-width="3" />
+  <text x="310" y="70">נקודת רוויה</text>
+</svg>
+
+<p>ככל שעוצמת האור עולה, קצב הפוטוסינתזה עולה עד שמגיעים לנקודת רוויה.</p>
+</section>
+
+<section>
+<h2>פוטוסינתזה והתחממות גלובלית</h2>
+<p>בפוטוסינתזה הצמחים משתמשים ב־CO₂ מהאוויר.</p>
+<p>CO₂ הוא גז חממה, ולכן פוטוסינתזה עוזרת להפחית התחממות גלובלית.</p>
+</section>
+
+<section>
+<h2>מקורות מידע</h2>
+<ul>
+<li>ספר לימוד מדעים</li>
+<li>סימולציית אופק</li>
+<li>סרטון הסבר ביוטיוב</li>
+<li>ChatGPT – כלי עזר בלבד</li>
+</ul>
+</section>
+
+<footer>
+<p>עבודה במדעים – הערכה חלופית</p>
+</footer>
+</body>
+</html>
